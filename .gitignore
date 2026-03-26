@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+
+# Generated pipeline output (large; do not commit)
+CMS_Pipeline/output_parquet/
+*.parquet
+
+# Go build / module caches (never commit)
+CMS_Pipeline/.gocache/
+CMS_Pipeline/.gomodcache/
